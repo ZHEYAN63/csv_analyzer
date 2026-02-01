@@ -41,6 +41,3 @@ def dataframe_agent(openai_api_key, df, query):
     response_dict = json.loads(response["output"])
     return response_dict
 
-import pandas as pd
-df = pd.read_csv("personal_data.csv")
-print(dataframe_agent("sk-7mqW6MNtveBUHgY3W62FSkduXlLsRtEGzT10Lpto6GZgc079",df,"数据里出现最多的职业是什么？"))
